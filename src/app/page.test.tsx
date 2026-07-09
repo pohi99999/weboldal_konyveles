@@ -20,12 +20,12 @@ test('Home page renders Hero section', () => {
   render(<Home />)
   expect(screen.getByText(/Precíz könyvelés/i)).toBeDefined()
   expect(screen.getByText(/nyugodt vállalkozás/i)).toBeDefined()
-  expect(screen.getByText(/Kérjen ajánlatot/i)).toBeDefined()
+  expect(screen.getByRole('link', { name: /Kérjen ajánlatot/i })).toBeDefined()
 })
 
 test('Home page renders Services section', () => {
   render(<Home />)
-  expect(screen.getByRole('heading', { name: /Mivel foglalkozunk\?/i, level: 2 })).toBeDefined()
+  expect(screen.getByRole('heading', { name: /Szolgáltatási portfólió/i, level: 2 })).toBeDefined()
   expect(screen.getByRole('heading', { name: /Teljes körű könyvelés/i, level: 4 })).toBeDefined()
   expect(screen.getByRole('heading', { name: /Bérszámfejtés/i, level: 4 })).toBeDefined()
   expect(screen.getByRole('heading', { name: /Adótanácsadás/i, level: 4 })).toBeDefined()
@@ -43,7 +43,7 @@ test('Home page renders Contact section with form', () => {
   expect(screen.getByRole('heading', { name: /Kapcsolatfelvétel/i, level: 2 })).toBeDefined()
   expect(screen.getByLabelText(/Név/i)).toBeDefined()
   expect(screen.getByLabelText(/E-mail/i)).toBeDefined()
-  expect(screen.getByLabelText(/Telefon/i)).toBeDefined()
+  expect(screen.getByLabelText(/^Telefon$/i)).toBeDefined()
   expect(screen.getByLabelText(/Üzenet/i)).toBeDefined()
   expect(screen.getByRole('button', { name: /Üzenet küldése/i })).toBeDefined()
 })

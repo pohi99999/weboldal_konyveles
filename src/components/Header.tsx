@@ -8,7 +8,7 @@ export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <header role="banner" className="fixed top-0 left-0 right-0 z-50 w-full py-4 px-6 border-b border-slate-200/50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-md text-slate-900 dark:text-slate-100 transition-all">
+    <header role="banner" className="fixed top-0 left-0 right-0 z-50 w-full py-4 px-6 border-b border-slate-200/20 dark:border-white/20 bg-white/70 dark:bg-slate-900/70 backdrop-blur-md text-slate-900 dark:text-slate-100 transition-all">
       <div className="max-w-7xl mx-auto flex justify-between items-center">
         <Link href="/" className="text-xl font-serif font-bold tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
           Pohánka és Társa Kft.
@@ -27,7 +27,7 @@ export default function Header() {
         {/* Mobile Menu Button */}
         <button 
           className="md:hidden p-2 text-slate-900 dark:text-slate-100 outline-none" 
-          aria-label="Menü megnyitása"
+          aria-label={isMenuOpen ? "Menü bezárása" : "Menü megnyitása"}
           onClick={() => setIsMenuOpen(!isMenuOpen)}
         >
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor" className="w-6 h-6">
@@ -42,7 +42,7 @@ export default function Header() {
 
       {/* Mobile Navigation Dropdown */}
       {isMenuOpen && (
-        <nav className="md:hidden absolute top-full left-0 right-0 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 shadow-xl animate-in slide-in-from-top duration-300">
+        <nav className="md:hidden absolute top-full left-0 right-0 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200/20 dark:border-white/20 shadow-xl animate-in slide-in-from-top duration-300">
           <ul className="flex flex-col p-6 gap-4 text-base font-medium">
             <li>
               <Link 

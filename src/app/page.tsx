@@ -121,7 +121,7 @@ export default function Home() {
             {/* Large Card: Teljes körű könyvelés */}
             <Link 
               href={services[0].href}
-              className="md:col-span-7 md:row-span-2 group relative overflow-hidden rounded-[2.5rem] bg-slate-900 p-12 flex flex-col justify-between transition-all duration-500 hover:shadow-2xl hover:shadow-blue-900/20 shadow-xl border border-white/5"
+              className="md:col-span-7 md:row-span-2 group relative overflow-hidden rounded-[2.5rem] bg-slate-900/80 backdrop-blur-md p-12 flex flex-col justify-between transition-all duration-500 hover:shadow-2xl hover:shadow-blue-900/20 shadow-xl border border-white/20"
             >
               <div className="absolute top-0 right-0 p-12 opacity-10 group-hover:scale-110 transition-transform duration-700">
                 <div className="w-64 h-64 bg-blue-500 rounded-full blur-[100px]" />
@@ -148,18 +148,18 @@ export default function Home() {
             {/* Small Card 1: Bérszámfejtés */}
             <Link 
               href={services[1].href}
-              className="md:col-span-5 group relative overflow-hidden rounded-[2.5rem] bg-white p-10 flex flex-col justify-between border border-slate-200 shadow-sm transition-all duration-500 hover:shadow-xl hover:-translate-y-1"
+              className="md:col-span-5 group relative overflow-hidden rounded-[2.5rem] bg-white/70 dark:bg-slate-900/70 backdrop-blur-md p-10 flex flex-col justify-between border border-slate-200/30 dark:border-white/20 shadow-sm transition-all duration-500 hover:shadow-xl hover:-translate-y-1"
             >
               <div className="flex flex-col">
                 <div className="w-12 h-12 bg-slate-100 text-slate-900 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-50 group-hover:text-blue-600 transition-colors">
                   {services[1].icon}
                 </div>
-                <h4 className="text-2xl font-serif font-bold text-slate-900 mb-4">{services[1].title}</h4>
-                <p className="text-slate-500 leading-relaxed font-medium">
+                <h4 className="text-2xl font-serif font-bold text-slate-900 dark:text-white mb-4">{services[1].title}</h4>
+                <p className="text-slate-500 dark:text-slate-400 leading-relaxed font-medium">
                   Zökkenőmentes bérszámfejtés és TB ügyintézés az elégedett munkavállalókért.
                 </p>
               </div>
-              <div className="mt-8 flex items-center text-blue-600 font-bold text-xs uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity">
+              <div className="mt-8 flex items-center text-blue-600 dark:text-blue-400 font-bold text-xs uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity">
                 Ismerje meg folyamatunkat →
               </div>
             </Link>
@@ -167,18 +167,18 @@ export default function Home() {
             {/* Small Card 2: Adótanácsadás */}
             <Link 
               href={services[2].href}
-              className="md:col-span-5 group relative overflow-hidden rounded-[2.5rem] bg-blue-50 p-10 flex flex-col justify-between border border-blue-100 shadow-sm transition-all duration-500 hover:shadow-xl hover:-translate-y-1"
+              className="md:col-span-5 group relative overflow-hidden rounded-[2.5rem] bg-blue-50/70 dark:bg-blue-950/40 backdrop-blur-md p-10 flex flex-col justify-between border border-blue-100/30 dark:border-white/20 shadow-sm transition-all duration-500 hover:shadow-xl hover:-translate-y-1"
             >
               <div className="flex flex-col">
                 <div className="w-12 h-12 bg-blue-600 text-white rounded-xl flex items-center justify-center mb-6 shadow-md shadow-blue-600/10">
                   {services[2].icon}
                 </div>
-                <h4 className="text-2xl font-serif font-bold text-slate-900 mb-4">{services[2].title}</h4>
-                <p className="text-slate-600 leading-relaxed font-medium">
+                <h4 className="text-2xl font-serif font-bold text-slate-900 dark:text-white mb-4">{services[2].title}</h4>
+                <p className="text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
                   Személyre szabott adóoptimalizálás a törvényes és hatékony működésért.
                 </p>
               </div>
-              <div className="mt-8 flex items-center text-blue-600 font-bold text-xs uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity">
+              <div className="mt-8 flex items-center text-blue-600 dark:text-blue-400 font-bold text-xs uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity">
                 Tervezzünk együtt →
               </div>
             </Link>
@@ -215,19 +215,19 @@ export default function Home() {
           </div>
           <div className="lg:w-1/2">
             <h2 className="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">A szakmai háttér</h2>
-            <h3 className="text-3xl md:text-5xl font-serif font-bold text-slate-900 mb-8 leading-tight">Pohánka Józsefné<br /><span className="text-slate-400 font-normal italic">Mérlegképes könyvelő</span></h3>
-            <div className="space-y-6 text-slate-600 text-lg leading-relaxed">
+            <h3 className="text-3xl md:text-5xl font-serif font-bold text-slate-900 mb-8 leading-tight">Pohánka Józsefné<br /><span className="text-slate-600 dark:text-slate-400 font-medium italic">Mérlegképes könyvelő</span></h3>
+            <div className="space-y-6 text-slate-600 dark:text-slate-300 text-lg leading-relaxed">
               <p>
                 Több mint két évtizede nem csupán számokkal, hanem sorsokkal és vállalkozásokkal foglalkozom. Regisztrált mérlegképes könyvelőként pályafutásom alatt több száz cégnek – a legkisebb egyéni vállalkozóktól a nagyobb társaságokig – segítettem megtalálni a biztonságot a pénzügyekben.
               </p>
-              <p className="p-8 bg-slate-50 rounded-2xl border-l-4 border-blue-600 font-medium italic text-slate-800">
+              <p className="p-8 bg-slate-50 dark:bg-slate-900/50 rounded-2xl border-l-4 border-blue-600 font-medium italic text-slate-800 dark:text-slate-200">
                 &quot;Számomra minden ügyfél egyformán fontos. Nem csak adatokat rögzítek: a célom a vállalkozások védelme és egy olyan stabil háttér megteremtése, ahol Ön nyugodtan alhat, tudva, hogy cége pénzügyei a legjobb kezekben vannak.&quot;
               </p>
               <p>
                 A Pohánka és Társa Kft. keretein belül azért dolgozom nap mint nap, hogy szakmai tudásommal és közvetlen, támogatató hozzáállásommal segítsem az Ön vállalkozásának növekedését és stabilitását.
               </p>
-              <div className="pt-8 border-t border-slate-100 flex flex-col items-start gap-4">
-                <p className="text-slate-400 text-sm font-bold uppercase tracking-widest">Szakmai hitvallásom</p>
+              <div className="pt-8 border-t border-slate-100 dark:border-slate-800 flex flex-col items-start gap-4">
+                <p className="text-slate-600 dark:text-slate-400 text-sm font-bold uppercase tracking-widest">Szakmai hitvallásom</p>
                 <Signature />
               </div>
             </div>
