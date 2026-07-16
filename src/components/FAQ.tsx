@@ -30,7 +30,7 @@ export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <section className="w-full py-24 px-6 bg-slate-50">
+    <section className="w-full py-32 px-6 bg-slate-50">
       <div className="max-w-4xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">Segítség</h2>
@@ -45,6 +45,8 @@ export default function FAQ() {
             >
               <button
                 onClick={() => setOpenIndex(openIndex === idx ? null : idx)}
+                aria-expanded={openIndex === idx}
+                aria-label={`${faq.question} részleteinek megtekintése`}
                 className="w-full p-6 text-left flex justify-between items-center gap-4"
               >
                 <span className="font-bold text-slate-900 text-lg">{faq.question}</span>
@@ -58,7 +60,7 @@ export default function FAQ() {
                     exit={{ height: 0, opacity: 0 }}
                     transition={{ duration: 0.3 }}
                   >
-                    <div className="px-6 pb-6 text-slate-600 leading-relaxed border-t border-slate-50 pt-4">
+                    <div className="px-6 pb-6 text-slate-800 leading-relaxed border-t border-slate-50 pt-4">
                       {faq.answer}
                     </div>
                   </motion.div>

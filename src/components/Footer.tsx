@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 export default function Footer() {
   return (
-    <footer role="contentinfo" className="w-full py-20 px-6 bg-slate-950 border-t border-white/5 mt-auto text-slate-400">
+    <footer role="contentinfo" className="w-full py-20 px-6 bg-slate-950 border-t border-white/5 mt-auto text-slate-300">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
           <div className="md:col-span-2">
@@ -57,9 +57,9 @@ export default function Footer() {
           </p>
         </div>
  
-        <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-bold uppercase tracking-widest text-slate-300">
+        <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-bold uppercase tracking-widest text-slate-200">
           <p>© {new Date().getFullYear()} Pohánka és Társa Kft. Minden jog fenntartva.</p>
-          <p>Készítette: <a href="https://www.pohankaestarsa.com/" className="text-slate-300 hover:text-blue-400 transition-colors" aria-label="Készítő weboldala: pohankaestarsa.com">pohankaestarsa.com</a></p>
+          <p>Készítette: <a href="https://www.pohankaestarsa.com/" className="text-slate-200 hover:text-blue-400 transition-colors" aria-label="Készítő weboldala: pohankaestarsa.com">pohankaestarsa.com</a></p>
         </div>
       </div>
     </footer>

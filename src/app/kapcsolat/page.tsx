@@ -15,14 +15,14 @@ export default function ContactPage() {
         description="Kérdése van? Kérjen ajánlatot vagy látogasson el hozzánk személyesen Zalaegerszegen."
       />
 
-      <AnimatedSection className="bg-white py-24">
+      <AnimatedSection className="bg-white py-32">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
             {/* Contact Info & Map */}
             <div className="space-y-12">
               <div>
                 <h2 className="text-3xl font-serif font-bold text-slate-900 mb-6">Elérhetőségeink</h2>
-                <div className="space-y-6 text-lg text-slate-600">
+                <div className="space-y-6 text-lg text-slate-800">
                   <div className="flex items-start gap-4">
                     <span className="text-2xl mt-1">📍</span>
                     <div>
@@ -66,20 +66,20 @@ export default function ContactPage() {
               <form className="space-y-6">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
-                    <label htmlFor="c-name" className="text-xs font-bold text-slate-500 uppercase tracking-widest">Név</label>
+                    <label htmlFor="c-name" className="text-xs font-bold text-slate-700 uppercase tracking-widest">Név</label>
                     <input type="text" id="c-name" required className="w-full px-6 py-4 rounded-2xl bg-white border border-slate-200 focus:border-blue-500 focus:outline-none transition-all" placeholder="Kovács János" />
                   </div>
                   <div className="space-y-2">
-                    <label htmlFor="c-email" className="text-xs font-bold text-slate-500 uppercase tracking-widest">E-mail</label>
+                    <label htmlFor="c-email" className="text-xs font-bold text-slate-700 uppercase tracking-widest">E-mail</label>
                     <input type="email" id="c-email" required className="w-full px-6 py-4 rounded-2xl bg-white border border-slate-200 focus:border-blue-500 focus:outline-none transition-all" placeholder="email@cege.hu" />
                   </div>
                 </div>
                 <div className="space-y-2">
-                  <label htmlFor="c-phone" className="text-xs font-bold text-slate-500 uppercase tracking-widest">Telefon</label>
+                  <label htmlFor="c-phone" className="text-xs font-bold text-slate-700 uppercase tracking-widest">Telefon</label>
                   <input type="tel" id="c-phone" className="w-full px-6 py-4 rounded-2xl bg-white border border-slate-200 focus:border-blue-500 focus:outline-none transition-all" placeholder="+36 30 123 4567" />
                 </div>
                 <div className="space-y-2">
-                  <label htmlFor="c-message" className="text-xs font-bold text-slate-500 uppercase tracking-widest">Miben segíthetünk?</label>
+                  <label htmlFor="c-message" className="text-xs font-bold text-slate-700 uppercase tracking-widest">Miben segíthetünk?</label>
                   <textarea id="c-message" required rows={4} className="w-full px-6 py-4 rounded-2xl bg-white border border-slate-200 focus:border-blue-500 focus:outline-none transition-all resize-none" placeholder="Írja le röviden igényeit..."></textarea>
                 </div>
                 
@@ -88,7 +88,7 @@ export default function ContactPage() {
                   <label htmlFor="c-callback" className="text-sm font-medium text-blue-900 cursor-pointer select-none">Visszahívást kérek a megadott telefonszámon</label>
                 </div>
 
-                <button type="submit" className="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-5 px-12 rounded-2xl transition-all shadow-xl shadow-blue-600/20 active:scale-[0.98]">
+                <button type="submit" aria-label="Ajánlat kérése" className="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-5 px-12 rounded-2xl transition-all shadow-xl shadow-blue-600/20 active:scale-[0.98]">
                   Ajánlat kérése
                 </button>
               </form>

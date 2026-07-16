@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 export default function ServiceHero({ title, description }: { title: string; description: string }) {
   return (
-    <section className="relative w-full overflow-hidden bg-slate-900 py-24 px-6 md:py-32 pt-32">
+    <section className="relative w-full overflow-hidden bg-slate-900 py-32 px-6 md:py-40 pt-40">
       <div className="absolute inset-0 z-0">
         <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-[500px] h-[500px] bg-blue-500/20 rounded-full blur-3xl opacity-50" />
       </div>

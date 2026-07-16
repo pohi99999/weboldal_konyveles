@@ -16,14 +16,14 @@ export default function PayrollPage() {
         description="Hatékony bérügyintézés és precíz munkaügyi adminisztráció, hogy Önnek csak a vállalkozása növekedésére kelljen koncentrálnia."
       />
 
-      <AnimatedSection className="bg-slate-50 py-24">
+      <AnimatedSection className="bg-slate-50 py-32">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
               <h2 className="text-3xl md:text-4xl font-serif font-bold text-slate-900">
                 Komplex bérügyintézés
               </h2>
-              <p className="text-lg text-slate-600 leading-relaxed">
+              <p className="text-lg text-slate-800 leading-relaxed">
                 A bérszámfejtés az egyik legérzékenyebb terület egy cég életében. Szakértő csapatunk 
                 naprakészen követi a munka törvénykönyve és a társadalombiztosítási jogszabályok 
                 változásait, garantálva a hibamentes működést.
@@ -52,7 +52,7 @@ export default function PayrollPage() {
                   </div>
                   <div>
                     <h4 className="font-bold text-slate-900">Jogbiztonság</h4>
-                    <p className="text-slate-600">Folyamatosan figyeljük a jogszabályváltozásokat.</p>
+                    <p className="text-slate-800">Folyamatosan figyeljük a jogszabályváltozásokat.</p>
                   </div>
                 </div>
                 <div className="flex items-start">
@@ -61,7 +61,7 @@ export default function PayrollPage() {
                   </div>
                   <div>
                     <h4 className="font-bold text-slate-900">Költséghatékonyság</h4>
-                    <p className="text-slate-600">Nincs szükség saját bérszámfejtő szoftverre és szakemberre.</p>
+                    <p className="text-slate-800">Nincs szükség saját bérszámfejtő szoftverre és szakemberre.</p>
                   </div>
                 </div>
                 <div className="flex items-start">
@@ -70,7 +70,7 @@ export default function PayrollPage() {
                   </div>
                   <div>
                     <h4 className="font-bold text-slate-900">Diszkréció</h4>
-                    <p className="text-slate-600">A béradatokat szigorúan bizalmasan kezeljük.</p>
+                    <p className="text-slate-800">A béradatokat szigorúan bizalmasan kezeljük.</p>
                   </div>
                 </div>
               </div>
@@ -79,12 +79,12 @@ export default function PayrollPage() {
         </div>
       </AnimatedSection>
 
-      <AnimatedSection className="bg-white py-24">
+      <AnimatedSection className="bg-white py-32">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <h2 className="text-3xl md:text-4xl font-serif font-bold text-slate-900 mb-8">
             Biztonság és Szakértelem
           </h2>
-          <p className="text-xl text-slate-600 leading-relaxed italic">
+          <p className="text-xl text-slate-800 leading-relaxed italic">
             &quot;A munkaügyi adminisztráció precizitása a munkavállalói elégedettség egyik kulcsa. 
             Segítünk, hogy ezen a területen is minden zökkenőmentes legyen.&quot;
           </p>

@@ -3,7 +3,7 @@ import Link from 'next/link';
 
 export default function ContactCTA() {
   return (
-    <section className="w-full py-20 px-6 bg-slate-50">
+    <section className="w-full py-24 px-6 bg-slate-50">
       <div className="max-w-5xl mx-auto bg-slate-900 rounded-[3rem] p-12 text-center shadow-2xl relative overflow-hidden">
         <div className="absolute top-0 right-0 w-64 h-64 bg-blue-600/20 blur-3xl -z-0" />
         <h2 className="text-3xl md:text-5xl font-serif font-bold text-white mb-8 relative z-10">Készen áll a stabil háttérre?</h2>

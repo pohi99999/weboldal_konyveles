@@ -16,15 +16,15 @@ export default function TaxAdvisoryPage() {
         description="Szakértő segítség az adódzsungelben: biztonság és stratégiai megtakarítás vállalkozása számára."
       />
 
-      <AnimatedSection className="bg-slate-50 py-24">
+      <AnimatedSection className="bg-slate-50 py-32">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
               <h2 className="text-3xl md:text-4xl font-serif font-bold text-slate-900">
                 Stratégiai adótervezés
               </h2>
-              <p className="text-lg text-slate-600 leading-relaxed">
-                Az adótanácsadás nem csupán a jogszabályok ismeretét jelenti, hanem azok kreatív és 
+              <p className="text-lg text-slate-800 leading-relaxed">
+                Adótanácsadásunk nem csupán a jogszabályok ismeretét jelenti, hanem azok kreatív és 
                 biztonságos alkalmazását az Ön vállalkozásának egyedi igényeire szabva. Segítünk 
                 megtalálni a legoptimálisabb utat.
               </p>
@@ -49,15 +49,15 @@ export default function TaxAdvisoryPage() {
                 <div className="space-y-4">
                   <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
                     <p className="font-bold text-slate-900">Cégalapításkor</p>
-                    <p className="text-sm text-slate-600">Hogy a kezdettől fogva a legjobb úton járjon.</p>
+                    <p className="text-sm text-slate-800">Hogy a kezdettől fogva a legjobb úton járjon.</p>
                   </div>
                   <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
                     <p className="font-bold text-slate-900">Növekedési fázisban</p>
-                    <p className="text-sm text-slate-600">Amikor a komplexitás új megoldásokat kíván.</p>
+                    <p className="text-sm text-slate-800">Amikor a komplexitás új megoldásokat kíván.</p>
                   </div>
                   <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200">
                     <p className="font-bold text-slate-900">NAV ellenőrzés előtt</p>
-                    <p className="text-sm text-slate-600">A felkészültség a legjobb védekezés.</p>
+                    <p className="text-sm text-slate-800">A felkészültség a legjobb védekezés.</p>
                   </div>
                 </div>
               </div>
@@ -67,12 +67,12 @@ export default function TaxAdvisoryPage() {
         </div>
       </AnimatedSection>
 
-      <AnimatedSection className="bg-white py-24">
+      <AnimatedSection className="bg-white py-32">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <h2 className="text-3xl md:text-4xl font-serif font-bold text-slate-900 mb-8">
             Biztonság és Tervszerűség
           </h2>
-          <p className="text-xl text-slate-600 leading-relaxed italic">
+          <p className="text-xl text-slate-800 leading-relaxed italic">
             &quot;Célunk, hogy vállalkozása a lehető legkedvezőbb adózási formában működjön, 
             elkerülve a felesleges kockázatokat és maximalizálva a megtakarításokat.&quot;
           </p>

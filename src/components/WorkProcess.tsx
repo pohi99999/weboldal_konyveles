@@ -27,7 +27,7 @@ const steps = [
 
 export default function WorkProcess() {
   return (
-    <section className="w-full py-24 px-6 bg-white">
+    <section className="w-full py-32 px-6 bg-white">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">Munkamenet</h2>
@@ -51,7 +51,7 @@ export default function WorkProcess() {
                 {step.icon}
               </div>
               <h4 className="text-xl font-bold text-slate-900 mb-3">{step.title}</h4>
-              <p className="text-slate-600 leading-relaxed">{step.description}</p>
+              <p className="text-slate-800 leading-relaxed">{step.description}</p>
             </motion.div>
           ))}
         </div>

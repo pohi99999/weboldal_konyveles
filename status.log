@@ -1,0 +1,21 @@
+Pohánka és Társa Kft. - Könyvelési Társweboldal
+Status Update: Premium Visual Refresh & WCAG AA Accessibility Improvements
+
+1. COLOR CONTRAST & ACCESSIBILITY (WCAG AA)
+- Fixed text contrast on white/light backgrounds by changing low-contrast colors (text-slate-500, text-slate-600) to highly readable alternatives (text-slate-700, text-slate-800) across all main pages and components (page.tsx, kapcsolat/page.tsx, konyveles/page.tsx, berszamfejtes/page.tsx, adotanacsadas/page.tsx, FAQ.tsx, WorkProcess.tsx, TrustTips.tsx).
+- Strengthened dark/light contrast for professional subtitles, specifically "Mérlegképes könyvelő" and the personal creed of Pohánka Józsefné (text-slate-800, dark:text-slate-200).
+- Improved text contrast in Footer links and details on dark background.
+
+2. INTERACTIVE & SEMANTIC ELEMENTS
+- Added proper, descriptive `aria-label` properties to buttons in FAQ accordion component (dynamic `aria-expanded` and `aria-label`).
+- Equipped ServiceWizard navigation step buttons with contextual `aria-label`s for clear option choices.
+- Appended `aria-label` attributes to the submit buttons on the home page and contact page forms.
+- Verified that all inputs in forms have valid corresponding label elements and that Next.js Image component has correct alt tag description.
+
+3. PREMIUM UI & VISUAL REFRESH
+- Service Cards upgraded to a premium feel: increased default shadow to shadow-md, added scale-up animations on hover (hover:scale-[1.03]), deepened shadow on hover (hover:shadow-2xl), and applied standard transition speeds (transition-all duration-300 ease-in-out).
+- Vertical spacing increased from py-24 to py-32 on all main sections (including the ServiceHero) for a more breathing, spacious editorial structure.
+
+4. TESTING & QUALITY ASSURANCE
+- Local production build completed successfully (Compiled and optimized without any warnings or errors).
+- All 13/13 vitest tests passed successfully. Updated test case selector in page.test.tsx to prevent collision with the new submit button aria-label.

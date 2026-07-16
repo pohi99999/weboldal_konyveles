@@ -24,12 +24,12 @@ export default function TrustTips() {
           <div className="flex-1 overflow-hidden h-12 relative">
              <div className="flex flex-col animate-vertical-slide">
                {tips.map((tip, idx) => (
-                 <p key={idx} className="h-12 flex items-center text-slate-600 dark:text-slate-400 text-lg font-medium italic">
+                 <p key={idx} className="h-12 flex items-center text-slate-800 dark:text-slate-300 text-lg font-medium italic">
                    &quot;{tip}&quot;
                  </p>
                ))}
                {/* Duplicate first tip for seamless loop */}
-               <p className="h-12 flex items-center text-slate-600 dark:text-slate-400 text-lg font-medium italic">
+               <p className="h-12 flex items-center text-slate-800 dark:text-slate-300 text-lg font-medium italic">
                  &quot;{tips[0]}&quot;
                </p>
              </div>

@@ -48,7 +48,7 @@ export default function ServiceWizard() {
   const result = getResult();
 
   return (
-    <section className="w-full py-24 px-6 bg-slate-900 overflow-hidden relative">
+    <section className="w-full py-32 px-6 bg-slate-900 overflow-hidden relative">
       {/* Background decorations */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-600/10 rounded-full blur-[100px]" />
@@ -78,6 +78,7 @@ export default function ServiceWizard() {
                     <button
                       key={item}
                       onClick={() => nextStep('type', item, 'employees')}
+                      aria-label={`Vállalkozás típus: ${item}`}
                       className="p-6 rounded-2xl bg-white/5 border border-white/10 text-white hover:bg-blue-600 transition-all text-lg font-medium text-left flex justify-between items-center group"
                     >
                       {item}
@@ -106,6 +107,7 @@ export default function ServiceWizard() {
                     <button
                       key={item.value}
                       onClick={() => nextStep('employees', item.value, 'vat')}
+                      aria-label={`Foglalkoztatottak száma: ${item.label}`}
                       className="p-8 rounded-2xl bg-white/5 border border-white/10 text-white hover:bg-blue-600 transition-all text-center flex flex-col items-center gap-4 group"
                     >
                       <span className="text-2xl font-bold">{item.label}</span>
@@ -130,6 +132,7 @@ export default function ServiceWizard() {
                     <button
                       key={item}
                       onClick={() => nextStep('vat', item, 'result')}
+                      aria-label={`ÁFA státusz: ${item}`}
                       className="p-10 rounded-2xl bg-white/5 border border-white/10 text-white hover:bg-blue-600 transition-all text-xl font-bold text-center"
                     >
                       {item}
@@ -158,7 +161,7 @@ export default function ServiceWizard() {
                   <a href="#contact" className="px-10 py-4 bg-white text-slate-900 rounded-full font-bold hover:bg-slate-100 transition-all">
                     Kérjen ajánlatot most
                   </a>
-                  <button onClick={reset} className="px-10 py-4 bg-white/5 text-white border border-white/10 rounded-full font-bold hover:bg-white/10 transition-all flex items-center gap-2 justify-center">
+                  <button onClick={reset} aria-label="Kérdőív újrakezdése" className="px-10 py-4 bg-white/5 text-white border border-white/10 rounded-full font-bold hover:bg-white/10 transition-all flex items-center gap-2 justify-center">
                     <RotateCcw className="w-4 h-4" /> Újrakezdés
                   </button>
                 </div>

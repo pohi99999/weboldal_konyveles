@@ -44,6 +44,6 @@ test('Home page renders Contact section with form', () => {
   expect(screen.getByLabelText(/Név/i)).toBeDefined()
   expect(screen.getByLabelText(/E-mail/i)).toBeDefined()
   expect(screen.getByLabelText(/^Telefon$/i)).toBeDefined()
-  expect(screen.getByLabelText(/Üzenet/i)).toBeDefined()
+  expect(screen.getByLabelText(/^Üzenet$/)).toBeDefined()
   expect(screen.getByRole('button', { name: /Üzenet küldése/i })).toBeDefined()
 })
