@@ -6,6 +6,9 @@ import ContactCTA from '@/components/ContactCTA';
 export const metadata: Metadata = {
   title: 'Adótanácsadás és Optimalizálás | Pohánka és Társa',
   description: 'Személyre szabott adótanácsadás és stratégiai tervezés induló és működő vállalkozásoknak.',
+  alternates: {
+    canonical: '/szolgaltatasok/adotanacsadas',
+  },
 };
 
 export default function TaxAdvisoryPage() {

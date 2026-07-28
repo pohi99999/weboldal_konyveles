@@ -17,7 +17,7 @@ import Footer from '@/components/Footer';
 import ScrollToTop from '@/components/ScrollToTop';
 
 export const metadata: Metadata = {
-
+  metadataBase: new URL("https://konyveles.pohankaestarsa.com"),
   title: {
     default: "Pohánka és Társa Kft. - Könyvelés és Adótanácsadás",
     template: "%s | Pohánka és Társa Kft.",
@@ -26,6 +26,9 @@ export const metadata: Metadata = {
   keywords: ["könyvelés", "adótanácsadás", "bérszámfejtés", "Pohánka és Társa", "könyvelő iroda"],
   authors: [{ name: "Pohánka Józsefné" }],
   creator: "Pohánka és Társa Kft.",
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     type: "website",
     locale: "hu_HU",
@@ -33,12 +36,27 @@ export const metadata: Metadata = {
     title: "Pohánka és Társa Kft. - Könyvelés és Adótanácsadás",
     description: "Megbízható könyvelési háttér az Ön vállalkozásának.",
     siteName: "Pohánka Könyvelés",
+    images: [
+      {
+        url: "/profil.jpeg",
+        width: 800,
+        height: 800,
+        alt: "Pohánka Józsefné - Pohánka és Társa Kft.",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Pohánka és Társa Kft. - Könyvelés",
     description: "Profi könyvelési szolgáltatások és adótanácsadás.",
+    images: ["/profil.jpeg"],
   },
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+    apple: "/favicon.ico",
+  },
+  manifest: "/manifest.webmanifest",
   robots: {
     index: true,
     follow: true,

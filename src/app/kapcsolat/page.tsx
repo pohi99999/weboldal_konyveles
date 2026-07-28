@@ -5,6 +5,9 @@ import AnimatedSection from '@/components/AnimatedSection';
 export const metadata: Metadata = {
   title: 'Kapcsolat | Pohánka és Társa Kft.',
   description: 'Vegye fel velünk a kapcsolatot! Könyvelő irodánk Zalaegerszeg belvárosában várja Önt.',
+  alternates: {
+    canonical: '/kapcsolat',
+  },
 };
 
 export default function ContactPage() {

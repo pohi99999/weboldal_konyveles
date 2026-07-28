@@ -6,6 +6,9 @@ import ContactCTA from '@/components/ContactCTA';
 export const metadata: Metadata = {
   title: 'Könyvelés és Számviteli Szolgáltatások Zalaegerszeg',
   description: 'Teljes körű könyvelés, kettős könyvvitel és pénzügyi beszámolók készítése KKV-k részére Zalaegerszegen.',
+  alternates: {
+    canonical: '/szolgaltatasok/konyveles',
+  },
 };
 
 export default function AccountingPage() {

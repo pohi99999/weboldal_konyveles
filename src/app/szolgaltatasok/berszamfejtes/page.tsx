@@ -6,6 +6,9 @@ import ContactCTA from '@/components/ContactCTA';
 export const metadata: Metadata = {
   title: 'Bérszámfejtés és Munkaügyi Ügyintézés | Pohánka és Társa',
   description: 'Profi bérszámfejtés, TB ügyintézés és munkaügyi nyilvántartások vezetése vállalkozások számára. Naprakész jogszabályi követés.',
+  alternates: {
+    canonical: '/szolgaltatasok/berszamfejtes',
+  },
 };
 
 export default function PayrollPage() {
