@@ -215,19 +215,19 @@ export default function Home() {
           </div>
           <div className="lg:w-1/2">
             <h2 className="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">A szakmai háttér</h2>
-            <h3 className="text-3xl md:text-5xl font-serif font-bold text-slate-900 mb-8 leading-tight">Pohánka Józsefné<br /><span className="text-slate-800 dark:text-slate-200 font-medium italic">Mérlegképes könyvelő</span></h3>
-            <div className="space-y-6 text-slate-800 dark:text-slate-200 text-lg leading-relaxed">
+            <h3 className="text-3xl md:text-5xl font-serif font-bold text-slate-900 mb-8 leading-tight">Pohánka Józsefné<br />            <span className="text-slate-800 dark:text-slate-300 font-medium italic">Mérlegképes könyvelő</span></h3>
+                        <div className="space-y-6 text-slate-800 dark:text-slate-300 text-lg leading-relaxed">
               <p>
                 Több mint két évtizede nem csupán számokkal, hanem sorsokkal és vállalkozásokkal foglalkozom. Regisztrált mérlegképes könyvelőként pályafutásom alatt több száz cégnek – a legkisebb egyéni vállalkozóktól a nagyobb társaságokig – segítettem megtalálni a biztonságot a pénzügyekben.
               </p>
-              <p className="p-8 bg-slate-50 dark:bg-slate-900/50 rounded-2xl border-l-4 border-blue-600 font-medium italic text-slate-800 dark:text-slate-200">
+              <p className="p-8 bg-slate-50 dark:bg-slate-900/50 rounded-2xl border-l-4 border-blue-600 font-medium italic text-slate-800 dark:text-slate-300">
                 &quot;Számomra minden ügyfél egyformán fontos. Nem csak adatokat rögzítek: a célom a vállalkozások védelme és egy olyan stabil háttér megteremtése, ahol Ön nyugodtan alhat, tudva, hogy cége pénzügyei a legjobb kezekben vannak.&quot;
               </p>
               <p>
                 A Pohánka és Társa Kft. keretein belül azért dolgozom nap mint nap, hogy szakmai tudásommal és közvetlen, támogatató hozzáállásommal segítsem az Ön vállalkozásának növekedését és stabilitását.
               </p>
               <div className="pt-8 border-t border-slate-100 dark:border-slate-800 flex flex-col items-start gap-4">
-                <p className="text-slate-800 dark:text-slate-200 text-sm font-bold uppercase tracking-widest">Szakmai hitvallásom</p>
+                <p className="text-slate-800 dark:text-slate-300 text-sm font-bold uppercase tracking-widest">Szakmai hitvallásom</p>
                 <Signature />
               </div>
             </div>
