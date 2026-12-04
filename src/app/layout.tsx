@@ -15,9 +15,10 @@ const playfair = Playfair_Display({
 import Header from "@/components/Header";
 import Footer from '@/components/Footer';
 import ScrollToTop from '@/components/ScrollToTop';
+import { SITE_URL } from '@/lib/site'
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://konyveles.pohankaestarsa.com"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Pohánka és Társa Kft. - Könyvelés és Adótanácsadás",
     template: "%s | Pohánka és Társa Kft.",
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "hu_HU",
-    url: "https://konyveles.pohankaestarsa.com",
+    url: SITE_URL,
     title: "Pohánka és Társa Kft. - Könyvelés és Adótanácsadás",
     description: "Megbízható könyvelési háttér az Ön vállalkozásának.",
     siteName: "Pohánka Könyvelés",
