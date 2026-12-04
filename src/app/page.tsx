@@ -5,6 +5,7 @@ import FAQ from '@/components/FAQ';
 import Signature from '@/components/Signature';
 import ServiceWizard from '@/components/ServiceWizard';
 import TrustTips from '@/components/TrustTips';
+import { SITE_URL } from '@/lib/site'
 
 export default function Home() {
   const jsonLd = {
@@ -12,7 +13,7 @@ export default function Home() {
     "@type": "AccountingService",
     "name": "Pohánka és Társa Kft. - Könyvelés",
     "description": "Profi könyvelési szolgáltatások, bérszámfejtés és adótanácsadás.",
-    "url": "https://konyveles.pohankaestarsa.com",
+    "url": SITE_URL,
     "telephone": "+36 20 485 5420",
     "address": {
       "@type": "PostalAddress",
