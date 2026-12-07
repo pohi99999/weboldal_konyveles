@@ -1,5 +1,5 @@
 'use client';
-import { motion } from 'framer-motion';
+import { useEffect, useState } from 'react';
 import { Lightbulb } from 'lucide-react';
 
 const tips = [
@@ -9,7 +9,19 @@ const tips = [
   "A kettős könyvvitel nem teher, hanem egy precíz tükör a vállalkozása valódi értékéről."
 ];
 
+const INTERVAL_MS = 6000;
+
 export default function TrustTips() {
+  const [active, setActive] = useState(0);
+
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const id = window.setInterval(() => {
+      setActive((i) => (i + 1) % tips.length);
+    }, INTERVAL_MS);
+    return () => window.clearInterval(id);
+  }, []);
+
   return (
     <div className="w-full py-12 bg-blue-600/5 border-y border-blue-500/10">
       <div className="max-w-7xl mx-auto px-6">
@@ -20,39 +32,25 @@ export default function TrustTips() {
             </div>
             <h5 className="text-lg font-bold text-slate-900 dark:text-white uppercase tracking-widest">Tudta-e?</h5>
           </div>
-          
-          <div className="flex-1 overflow-hidden h-12 relative">
-             <div className="flex flex-col animate-vertical-slide">
-               {tips.map((tip, idx) => (
-                 <p key={idx} className="h-12 flex items-center text-slate-800 dark:text-slate-300 text-lg font-medium italic">
-                   &quot;{tip}&quot;
-                 </p>
-               ))}
-               {/* Duplicate first tip for seamless loop */}
-               <p className="h-12 flex items-center text-slate-800 dark:text-slate-300 text-lg font-medium italic">
-                 &quot;{tips[0]}&quot;
-               </p>
-             </div>
+
+          {/* Minden idézet ugyanabban a rácscellában áll: a doboz a leghosszabbhoz igazodik,
+              egyszerre csak egy látszik, így mobilon sem csúsznak egymásra. */}
+          <div className="flex-1 w-full grid" aria-live="polite">
+            {tips.map((tip, idx) => (
+              <p
+                key={idx}
+                aria-hidden={idx !== active}
+                data-testid="trust-tip"
+                className={`[grid-area:1/1] self-center text-center md:text-left text-slate-800 dark:text-slate-300 text-base md:text-lg font-medium italic transition-opacity duration-700 ${
+                  idx === active ? 'opacity-100' : 'opacity-0'
+                }`}
+              >
+                &quot;{tip}&quot;
+              </p>
+            ))}
           </div>
         </div>
       </div>
-
-      <style jsx>{`
-        @keyframes vertical-slide {
-          0% { transform: translateY(0); }
-          20% { transform: translateY(0); }
-          25% { transform: translateY(-3rem); }
-          45% { transform: translateY(-3rem); }
-          50% { transform: translateY(-6rem); }
-          70% { transform: translateY(-6rem); }
-          75% { transform: translateY(-9rem); }
-          95% { transform: translateY(-9rem); }
-          100% { transform: translateY(-12rem); }
-        }
-        .animate-vertical-slide {
-          animation: vertical-slide 20s infinite ease-in-out;
-        }
-      `}</style>
     </div>
   );
 }
